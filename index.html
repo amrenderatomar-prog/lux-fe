@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover,maximum-scale=1.0, user-scalable=no" />
+    <link href="/src/index.css" rel="stylesheet" />
+  
+
+
+    <!-- Favicon placeholders -->
+    <link id="favicon-16" rel="icon" type="image/png" sizes="16x16" href="" />
+    <link id="favicon-32" rel="icon" type="image/png" sizes="32x32" href="" />
+    <link id="favicon-96" rel="icon" type="image/png" sizes="96x96" href="" />
+    <link id="favicon-128" rel="icon" type="image/png" sizes="128x128" href="" />
+    <link id="favicon-196" rel="icon" type="image/png" sizes="196x196" href="" />
+
+    <!-- Apple touch icons -->
+    <link id="apple-57" rel="apple-touch-icon" sizes="57x57" href="" />
+    <link id="apple-60" rel="apple-touch-icon" sizes="60x60" href="" />
+    <link id="apple-72" rel="apple-touch-icon" sizes="72x72" href="" />
+
+    <title>Shop&Source</title>
+    <script>
+        const isDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const folder = isDarkMode ? '/favicons/Dark Mode/' : '/favicons/Light Mode/';
+        console.log(folder);
+
+        // Standard favicons
+        document.getElementById('favicon-16').href = folder + 'favicon-16x16.png';
+        document.getElementById('favicon-32').href = folder + 'favicon-32x32.png';
+        document.getElementById('favicon-96').href = folder + 'favicon-96x96.png';
+        document.getElementById('favicon-128').href = folder + 'favicon-128x128.png';
+        document.getElementById('favicon-196').href = folder + 'favicon-196x196.png';
+
+        // Apple touch icons
+        document.getElementById('apple-57').href = folder + 'apple-touch-icon-57x57.png';
+        document.getElementById('apple-60').href = folder + 'apple-touch-icon-60x60.png';
+        document.getElementById('apple-72').href = folder + 'apple-touch-icon-72x72.png';
+    </script>
+
+</head>
+
+<body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script src="https://static.sumsub.com/idensic/static/sns-websdk.js"></script>
+    <script src="https://cdn.checkout.com/js/framesv2.min.js"></script>
+</body>
+
+</html>

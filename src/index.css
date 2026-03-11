@@ -1,0 +1,532 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap'); */
+@import "tailwindcss";
+@tailwind utilities;
+@tailwind base;
+@tailwind components;
+
+/* tailwind configs ======================================*/
+@theme {
+  --color-stroke: #f2f3f3;
+  --color-lightGray: #666666;
+  --color-lime: #e0ff82;
+  --color-primaryDark: #1f2223;
+  --color-bg: #f7f8f8;
+  --color-strokeDarker: #e6e6e6;
+  --color-pastelYellow: #fbe7a1;
+  /* --color-gray-50: #f7f8f8; */
+  --color-white-900: #ffffff;
+
+  /* color schema */
+
+  /* gray */
+  --color-gray-50: #f2f3f3;
+  --color-gray-100: #f7f8f8;
+  --color-gray-200: #e6e6e6;
+  --color-gray-800: #666666;
+  --color-gray-900: #415762;
+
+  /* black */
+  --color-black-500: #1f2223;
+  --color-black-850: rgba(0, 0, 0, 0.75);
+  --color-black-900: #000000;
+
+  /* lime */
+  --color-lime-50: #e0ff82;
+
+  /* green */
+  --color-green-50: #a8e6cf;
+  --color-green-100: #00b845;
+
+  /* red */
+  --color-red-50: #ffabab;
+  --color-red-100: #ff4747;
+
+  /* yellow */
+  --color-yellow-50: #fbe7a1;
+
+  /* blue */
+  --color-blue-50: #aedff7;
+
+  /* orange */
+  --color-orange-50: #ffd3b6;
+
+  /* purple */
+  --color-purple-50: #d7bde2;
+
+  /* teal */
+  --color-teal-50: #b2dfdb;
+
+  /* mint */
+  --color-mint-50: #c8e6c9;
+
+  /* lavender */
+  --color-lavender-50: #e6e6fa;
+
+  /* box-shadow */
+  --shadow-sm: 0px 4px 20px 0px rgba(0, 0, 0, 0.08);
+
+  /* custom break point */
+  --breakpoint-3xl: 124rem;
+  --breakpoint-4xl: 138rem;
+  --breakpoint-xs: 400px;
+}
+
+/* ======================================================= */
+
+@font-face {
+  font-family: "manrope";
+  src: url("./assets/fonts/Manrope-Regular.ttf");
+}
+
+@font-face {
+  font-family: "grotesk";
+  src: url("./assets/fonts/SpaceGrotesk-Regular.ttf");
+}
+
+body {
+  font-family: "manrope", sans-serif;
+}
+
+.custom-header-height .ant-table-header {
+  height: 32px;
+  /* Set the height of the header row */
+}
+
+.custom-header-height .ant-table-header th {
+  height: 32px;
+  /* Set the height of each header cell */
+  line-height: 32px;
+  /* Center the text vertically */
+}
+
+.ant-table-thead th {
+  font-size: 12px;
+  color: #1f2223 !important;
+  background: #f7f8f8 !important;
+  /* text-align: center !important; */
+}
+
+.antModal {
+  width: 85vw !important;
+  max-height: 90vh !important;
+  overflow-y: auto !important;
+}
+
+.combineParcelsModal .ant-modal-content {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.antModal-invoice {
+  width: 85vw !important;
+  max-height: 85vh !important;
+  overflow-y: auto !important;
+}
+
+.antModal-package-detail {
+  width: 100vw !important;
+  max-height: 100vh !important;
+  min-height: 100vh !important;
+  overflow-y: auto !important;
+}
+
+.antModal-package-detail .ant-modal-content {
+  padding: 10px !important;
+}
+
+.ant-modal-body {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.ant-modal-body::-webkit-scrollbar {
+  width: 0px;
+  display: none;
+}
+
+/* Firefox */
+.ant-modal-body {
+  scrollbar-width: none;
+}
+
+/* IE and Edge */
+.ant-modal-body {
+  -ms-overflow-style: none;
+}
+
+.ant-select-outlined {
+  height: max-content;
+}
+
+.custom-select .ant-select-selector {
+  background-color: #f7f8f8 !important;
+  height: 3.125rem !important;
+  display: flex;
+  align-items: center;
+  color: #1f2223 !important;
+  font-weight: 500;
+  border-radius: 0.375rem;
+  padding: 0 12px !important;
+  border: none !important;
+}
+
+.custom-select .ant-select-selection-placeholder {
+  color: #666666 !important;
+  /* Tailwind's text-gray-400 */
+  font-weight: 400;
+}
+
+.custom-input input::placeholder {
+  font-size: 12px;
+  color: #666666;
+  font-weight: 400;
+}
+
+.custom-select .ant-select-arrow {
+  top: 25px;
+}
+
+.custom-select-filter .ant-select-selector {
+  background-color: #f7f8f8 !important;
+  display: flex;
+  align-items: center;
+  color: #1f2223 !important;
+  font-weight: 500;
+  border-radius: 0.375rem;
+  padding: 0 12px !important;
+  border: none !important;
+  height: 35px !important;
+  width: 110px !important;
+}
+
+.custom-checkbox .ant-checkbox-inner {
+  border-color: #1f2223 !important;
+  background-color: white !important;
+  border-radius: 2px !important;
+}
+
+.custom-checkbox .ant-checkbox-checked .ant-checkbox-inner {
+  background-color: #1f2223 !important;
+}
+
+.custom-checkbox .ant-checkbox-checked .ant-checkbox-inner::after {
+  border-color: white !important;
+  /* Check icon color */
+}
+
+.custom-rounded-checkbox .ant-checkbox-inner {
+  border-color: #1f2223 !important;
+  background-color: white !important;
+  border-radius: 100% !important;
+  border: 1px solid #666666 !important;
+}
+
+.custom-rounded-checkbox .ant-checkbox-checked .ant-checkbox-inner {
+  background-color: #1f2223 !important;
+  border: 2px solid #666666 !important;
+}
+
+.custom-rounded-checkbox .ant-checkbox-checked .ant-checkbox-inner::after {
+  border-color: white !important;
+  /* Check icon color */
+}
+
+/* no scrollbar */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.dark-timeline .ant-timeline-item-tail {
+  border-left: 2px solid #1f2223 !important;
+}
+
+.dark-timeline .ant-timeline-item:not(:last-child) .ant-timeline-item-tail {
+  border-left: 2px solid #1f2223 !important;
+}
+
+/* default arrows remove */
+/* Chrome, Safari, Edge, Opera */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* notification */
+.success-notification-text {
+  color: green;
+}
+
+.error-notification-text {
+  color: red;
+}
+
+.no-hover-btn,
+.no-hover-btn:hover,
+.no-hover-btn:focus {
+  background-color: transparent !important;
+  border-color: #f2f3f3 !important;
+  color: #1f2223 !important;
+  box-shadow: none !important;
+}
+
+/* Only apply to the specific table with 'payment-table' class */
+.payment-table .ant-table-thead > tr > th {
+  background-color: white !important;
+}
+
+.custom-black-switch.ant-switch-checked {
+  background-color: black !important;
+}
+
+.ant-drawer-content {
+  width: auto !important;
+}
+
+.ant-drawer-content-wrapper {
+  box-shadow: none !important;
+  margin-bottom: 36px !important;
+}
+
+.custom-black-checkbox .ant-checkbox-inner {
+  border-color: black !important;
+}
+
+.custom-black-checkbox .ant-checkbox-checked .ant-checkbox-inner {
+  background-color: black !important;
+  border-color: black !important;
+}
+
+/* .ant-input-number .ant-input-number-handler-wrap {
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: flex !important;
+} */
+
+.custom-select-filter .ant-select-selection-placeholder {
+  color: #1f2937 !important;
+  font-size: 0.75rem;
+}
+
+.ant-input-number-handler-wrap {
+  opacity: 1 !important;
+  display: flex !important;
+}
+
+:where(.css-dev-only-do-not-override-1a3rktk).ant-input-outlined {
+  background: #f7f7f7 !important;
+  border-width: 0px !important;
+  border-style: none !important;
+  border-color: #f7f7f7 !important;
+}
+
+:where(.css-dev-only-do-not-override-1a3rktk).ant-input-group
+  .ant-input-group-addon {
+  padding: 16px 11px !important;
+  color: #666666 !important;
+
+  border-width: 0px !important;
+  border-style: none !important;
+  border-color: #f7f7f7 !important;
+}
+
+:where(.css-dev-only-do-not-override-1a3rktk).ant-input-group .ant-input {
+  height: 48px !important;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-in-out;
+}
+
+.ant-modal-wrap {
+  background-color: rgba(0, 0, 0, 0.75) !important;
+}
+
+.custom-modal .ant-modal-content {
+  border-radius: 16px !important;
+  padding: 40px !important;
+}
+
+.custom-modal .ant-modal-close {
+  top: 40px !important;
+  right: 40px !important;
+}
+
+@media screen and (max-width: 500px) {
+  .custom-modal .ant-modal-content {
+    padding: 20px !important;
+  }
+
+  .antModal,
+  .antModal-invoice {
+    width: 100vw !important;
+    max-height: 100vh !important;
+    overflow-y: auto !important;
+  }
+
+  .custom-modal .ant-modal-close {
+    top: 20px !important;
+    right: 20px !important;
+  }
+
+  .parcel-images-modal .ant-modal-content {
+    padding: 10px !important;
+  }
+}
+
+.custom-modal .ant-modal-close-x > span > svg {
+  width: 20px !important;
+  height: 20px !important;
+}
+
+.CustomRadio[type="radio"]:checked {
+  background-repeat: no-repeat;
+  background-position: 0px -1.5px !important;
+  background: white;
+  background-image: url("data:image/svg+xml,%3Csvg width='20' height='25' viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M5.414 11L4 12.414l5.414 5.414L20.828 6.414 19.414 5l-10 10z' fill='%23000' fill-rule='nonzero'/%3E%3C/svg%3E ");
+}
+
+.search-custom {
+  width: 240px !important;
+  height: 40px !important;
+}
+
+.search-custom .ant-input {
+  height: 40px !important;
+}
+
+.custom-table .ant-table-thead > tr > th:not(:last-child) {
+  border-right: none !important;
+}
+
+.custom-table .ant-table-thead > tr > th {
+  background-color: white !important;
+  border-inline-end: none !important;
+}
+
+.parcel-images-modal .ant-modal-close {
+  top: 40px;
+  right: 30px;
+}
+
+.ant-select-item-option-selected {
+  background-color: #e6f4ff !important;
+}
+
+.multiple-select-dropdown .ant-select-selector .ant-select-selection-wrap {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin-top: 10px;
+}
+
+.multiple-select-dropdown .ant-select-selection-overflow-item {
+  padding-right: 20px !important;
+}
+
+.custom-scroll {
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.custom-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+
+/* Override Ant Design DatePicker hover behavior */
+.custom-datepicker-popup .ant-picker-cell-inner:hover {
+  background-color: #e6f7ff !important;
+  /* Light blue or whatever suits */
+  color: #000 !important;
+  /* Ensure text remains visible */
+}
+
+/* Optional: selected date styling */
+.custom-datepicker-popup .ant-picker-cell-selected .ant-picker-cell-inner {
+  background-color: #1677ff !important;
+  /* Primary color */
+  color: #fff !important;
+}
+
+/* globals.css */
+.ant-drawer .ant-drawer-body a {
+  color: inherit !important;
+  text-decoration: none !important;
+  background-color: unset !important;
+}
+
+/* Mobile Bottom Navigation  Bar */
+.bottom-navbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  /* Prevent being hidden behind browser chrome */
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-bottom: constant(safe-area-inset-bottom);
+  /* for older iOS Safari */
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 260px;
+  right: 0;
+  z-index: 1000;
+  height: 80px;
+  background: transparent !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  background-color: rgba(255, 255, 255, 0.35) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.2s ease;
+}
+
+.content {
+  padding-top: 80px;
+  /* Match the header height */
+}
+
+@media screen and (max-width: 768px) {
+  .navbar {
+    left: 0;
+    height: 100px;
+  }
+
+  .content {
+    padding-top: 135px;
+  }
+}
+
+.no-scroll {
+  overflow: hidden !important;
+  touch-action: none;
+  /* disables touch scrolling */
+}

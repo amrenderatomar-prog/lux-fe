@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.gitignore
+*.md
+Dockerfile
+docker-compose.yaml
+Jenkinsfile
+.env
+.prettierignore
+.prettierrc.json
+eslint.config.js
